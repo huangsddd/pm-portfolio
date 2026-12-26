@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>日光所及 · 个人摄影作品集</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#1b2e30;font:15px system-ui}header{display:flex;align-items:center;justify-content:space-between;padding:0 4vw;height:70px}strong{font:22px serif;letter-spacing:.2em}a{color:#174956;margin-left:16px;text-underline-offset:4px}iframe{width:100%;height:calc(100dvh - 70px);border:none;display:block}p{text-align:center;margin-top:25vh}</style>
+<header><strong>日光所及</strong><div><a id="openpdf" hidden>打开 PDF</a><a id="save" download="个人摄影作品集.pdf" hidden>下载原件</a></div></header>
+<p id="statusText">正在载入摄影作品集…</p>
+<script>
+(async()=>{const info=document.querySelector('p');try{
+ const parts=await Promise.all(Array.from({length:14},async(_,i)=>{const res=await fetch('./pdf/'+i+'.bin');if(!res.ok)throw Error();return res.arrayBuffer()}));
+ const file=new Blob(parts,{type:'application/pdf'});if(file.size!==10021703)throw Error();
+ const url=URL.createObjectURL(file);for(const a of document.querySelectorAll('a')){a.href=url;a.hidden=false}
+ const frame=document.createElement('iframe');frame.title='个人摄影作品集';frame.src=url;info.replaceWith(frame)
+}catch(e){info.textContent='作品集加载失败，请刷新重试。'}})()
+</script></html>

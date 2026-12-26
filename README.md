@@ -8,4 +8,4 @@
 
 ## 个人摄影作品集
 
-[《日光所及》 · 在线阅读（PDF，16 页）](https://huangsddd.github.io/pm-portfolio/photography.pdf)
+[《日光所及》 · 在线阅读（PDF，16 页）](https://huangsddd.github.io/pm-portfolio/photography.pdf) · [查看与下载原画质 PDF（10 MB）](https://huangsddd.github.io/pm-portfolio/original/)
