@@ -1,9 +1,34 @@
 # 准价｜电商搜索与商品匹配策略优化
 
+**[体验 V2 裙装](https://huangsddd.github.io/pm-portfolio/projects/zhunjia/demo/?category=skirt)**　·　[体验 V2 行李箱](https://huangsddd.github.io/pm-portfolio/projects/zhunjia/demo/)　·　[对照 V1](https://huangsddd.github.io/pm-portfolio/projects/zhunjia/demo/v1/)　·　[下载双版本离线源码包](https://huangsddd.github.io/pm-portfolio/projects/zhunjia/downloads/zhunjia-v1-v2.zip)
+
 针对电商低价引流、多规格商品价格错配等问题，搭建电商搜索策略模拟平台。<br>
 V1 以行李箱为例，实现搜索报价、价格排序与详情规格对齐。<br>
 V2 拓展至裙装场景，模拟搜索意图识别、单品缺货时的套装补充展示，以及商家商品标注与搜索加权机制。
 
-**[在线体验](https://huangsddd.github.io/pm-portfolio/projects/zhunjia/demo/)**　[对照 V1 行李箱版](https://huangsddd.github.io/pm-portfolio/projects/zhunjia/demo/v1/)
+## 试试同一家店的不同搜索结果
 
-![准价商品搜索、套装展示与商家标注演示](images/demo.gif)
+1. 在 V2 搜 **裙子**，点击 **含裙套装** 跳到补充区。织序的单裙缺货，仍可查看 199 元的上衣与半身裙两件套。点开详情，默认选中整套。
+2. 改搜 **半身裙**。这次只找单品，织序的套装不会出现在现货结果中。进入 **规则验证**，勾选 **织序单裙补货**，观察单裙和套装的数量变化。
+3. 在 **商家助手** 选择织序，点击 **按清单填入建议**，核对套装组成及腰带角色。保存后查看已保存的搜索结果，对比综合推荐和价格排序。
+
+![准价新版界面演示，从指定行李箱尺寸到裙装补充展示、商家标注和规则验证](images/demo.gif)
+
+## 两个版本的区别
+
+| 版本 | 体验重点 | 示例 |
+| --- | --- | --- |
+| [V1 源码](demo/v1/index.html) | 32 条行李箱商品链接，列表报价、排序和详情默认选项指向同一规格 | 搜“24寸行李箱”，查看 24 寸现货和缺货款 |
+| [V2 源码](demo/index.html) | 保留 V1 的全部行李箱，新增 32 条服饰链接、商家助手和规则验证 | 比较“裙子”“半身裙”“裙子套装”和“腰带” |
+
+商品、价格、库存和排名均为模拟数据。补充区的数量反映符合展示条件的商品数，无法据此判断购买意愿或转化率。
+
+## 使用与目录
+
+在线体验无需下载或登录。离线使用时，解压后用浏览器打开 `V2/index.html` 或 `V1/index.html`。每个文件都包含页面样式、交互代码、插画和模拟数据，无需安装依赖或启动服务器。搜索支持示例词及部分同义词，刷新后重置演示状态。
+
+| 仓库路径 | 内容 |
+| --- | --- |
+| [demo/](demo/) | V2 的完整网页，子目录 [v1/](demo/v1/) 存放 V1 |
+| [downloads/](downloads/) | 两个版本的离线源码包及包内说明 |
+| [images/](images/) | 作品集封面和操作演示动图 |
