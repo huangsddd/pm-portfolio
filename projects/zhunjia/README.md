@@ -1,6 +1,6 @@
 # 准价｜电商搜索与商品匹配策略优化
 
-**[体验 V2 裙装](https://huangsddd.github.io/pm-portfolio/projects/zhunjia/demo/?category=skirt)**　·　[体验 V2 行李箱](https://huangsddd.github.io/pm-portfolio/projects/zhunjia/demo/)　·　[对照 V1](https://huangsddd.github.io/pm-portfolio/projects/zhunjia/demo/v1/)　·　[下载双版本离线源码包](https://huangsddd.github.io/pm-portfolio/projects/zhunjia/downloads/zhunjia-v1-v2.zip)
+**[在线体验 V2（行李箱与裙装）](https://huangsddd.github.io/pm-portfolio/projects/zhunjia/demo/)**　·　[对照 V1（行李箱）](https://huangsddd.github.io/pm-portfolio/projects/zhunjia/demo/v1/)　·　[下载双版本离线源码包](https://huangsddd.github.io/pm-portfolio/projects/zhunjia/downloads/zhunjia-v1-v2.zip)
 
 针对电商低价引流、多规格商品价格错配等问题，搭建电商搜索策略模拟平台。<br>
 V1 以行李箱为例，实现搜索报价、价格排序与详情规格对齐。<br>
