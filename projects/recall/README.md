@@ -1,6 +1,6 @@
 # 拾知 Recall · AI 收藏夹管理与检索工具
 
-**[打开网页体验](https://huangsddd.github.io/pm-portfolio/projects/recall/demo/)**　·　[下载本地版及采集插件](https://github.com/huangsddd/pm-portfolio/releases/download/recall-v1.8/Recall-v1.8.zip)　·　[浏览源码与测试](toolkit/)　·　[下载源码工具包](https://github.com/huangsddd/pm-portfolio/releases/download/recall-v1.8/Recall-toolkit-v1.8.zip)
+**[打开网页体验](https://huangsddd.github.io/pm-portfolio/projects/recall/demo/)**　·　**[版本迭代记录](https://huangsddd.github.io/pm-portfolio/projects/recall/changelog/)**　·　[下载本地版及采集插件](https://github.com/huangsddd/pm-portfolio/releases/download/recall-v1.8/Recall-v1.8.zip)　·　[浏览源码与测试](toolkit/)　·　[下载源码工具包](https://github.com/huangsddd/pm-portfolio/releases/download/recall-v1.8/Recall-toolkit-v1.8.zip)
 
 只记得“旅行相册”，想不起收藏时的标题？拾知把不同来源的收藏放在一起，结合关键词、主题和语义线索，帮你找回想看的内容。
 
