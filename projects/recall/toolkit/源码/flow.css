@@ -1,0 +1,20 @@
+#prog16{display:block;width:100%;accent-color:#138167;height:10px;margin:12px 0}
+.stage16{display:flex;gap:6px;margin:0 0 18px}
+.stage16 b{flex:1;text-align:center;color:#61736e;background:#f1f5f3;font-size:13px;border-radius:8px;padding:8px 2px}
+.stage16 .active{background:#107858;color:white}
+.flowNote{margin:8px 0;padding:9px 12px;background:#edf7f2;color:#235e4f;font-size:13px;line-height:1.6;border-radius:8px}
+[data-move16] .cover,[data-move16] .title,.aiRow .aiText{cursor:grab;user-select:none;-webkit-user-drag:none}
+[data-move16] .cover{touch-action:none}
+.moveHandle{font-size:12px;cursor:grab;color:#186a55;padding:2px 5px;border-radius:6px;background:#eaf6f1;touch-action:none;white-space:nowrap}
+.dragging16,.dragging16 *{user-select:none!important;cursor:grabbing!important}
+.origin16{opacity:.5}
+#dropTray16,#ghost16{position:fixed;z-index:1900;box-shadow:0 12px 38px #16352a32;background:white;color:#174b3d;border:1px solid #c6e4d7;border-radius:15px;padding:12px}
+#dropTray16{top:6dvh;width:min(305px,74vw);display:flex;flex-direction:column;gap:8px;max-height:88dvh}
+#dropTray16>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;overflow:auto;overscroll-behavior:contain}
+#dropTray16 button{border-radius:8px;padding:9px 6px;color:#185641;background:#edf5f1;font-size:13px;overflow-wrap:anywhere;white-space:normal}
+.dragging16 #rail .over16,.dragging16 #dropTray16 button.over16{background:#107858;color:white}
+#ghost16{pointer-events:none;z-index:1901;max-width:170px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;background:#125b48;color:white;opacity:.88;padding:8px 12px}
+#toast .inlineUndo{display:inline;background:none;color:inherit;text-decoration:underline;margin-left:8px}
+#topGrid:empty:after{content:"暂时没有匹配的主题";color:var(--m)}
+#smart .ocrPeek summary{padding:3px;font-size:12px}
+@media(max-width:650px){.moveHandle{font-size:11px;padding:2px 3px}.card .foot{flex-wrap:wrap}#smart .flowNote{font-size:12px}.stage16 b{font-size:12px}}

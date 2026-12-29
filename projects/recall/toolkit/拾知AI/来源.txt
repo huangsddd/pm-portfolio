@@ -1,0 +1,9 @@
+BGE-small-zh-v1.5 · https://huggingface.co/BAAI/bge-small-zh-v1.5
+ONNX int8 model & vocab · https://huggingface.co/Xenova/bge-small-zh-v1.5/tree/75c43b069aac4d136ba6bc1122f995fedcfd2781
+ONNX Runtime Web 1.17.3 · https://www.npmjs.com/package/onnxruntime-web/v/1.17.3
+CLIP ViT-B/32 · https://github.com/openai/CLIP
+Image encoder and text prototypes · https://huggingface.co/Xenova/clip-vit-base-patch32/tree/6b7c523703ae26e39be4b03774966f8571c7f523
+PP-OCRv4 · PaddleOCR copyright PaddlePaddle Authors · https://github.com/PaddlePaddle/PaddleOCR · Apache 2.0
+Chinese mobile detection & recognition model files from rapidocr_onnxruntime 1.4.4 · https://pypi.org/project/rapidocr-onnxruntime/1.4.4/ · https://github.com/RapidAI/RapidOCR
+Dictionary ppocr_keys_v1.txt · https://github.com/PaddlePaddle/PaddleOCR/tree/release/2.7/ppocr/utils
+Models are distributed unchanged, encoded as Base64. Custom preprocessing and decoding are in ocr-worker.js.

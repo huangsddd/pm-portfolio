@@ -1,0 +1,8 @@
+
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><title>拾知采集器</title>
+<style>body{font:14px/1.6 "Microsoft YaHei",sans-serif;width:340px;padding:16px;margin:0;color:#143c33}h2{margin:0}p{font-size:13px;color:#59706a}button{background:#08745e;color:white;border:0;border-radius:9px;padding:11px;font:inherit;cursor:pointer}button:disabled{opacity:.5}#scan{width:100%}#rows{max-height:230px;overflow:auto}label{display:flex;gap:8px;align-items:center;overflow-wrap:anywhere;padding:7px 0;border-bottom:1px solid #e5eeeb}input{accent-color:#08745e}footer{display:flex;justify-content:space-between;align-items:center;margin-top:12px}#empty{background:#edf4f1;color:#34524a}#msg{color:#08745e}.bulk{display:flex;gap:8px}.bulk button{background:#eef6f1;color:#206052;padding:4px 10px;font-size:12px}footer button{font-size:13px;padding:9px}#rows{margin-top:9px}</style>
+<h2>拾知 · 收藏采集器</h2><p>在自己的小红书或 B 站收藏页，先滚动加载内容。仅收集链接、标题、可见作者和封面地址，换页后可追加。</p>
+<button id="scan">收集本页链接和封面</button><p id="msg" role="status"></p><div class="bulk"><button id="all">全选有效项</button><button id="none">取消全选</button></div><div id="rows"></div><footer><button id="empty">清空暂存</button><button id="copy">复制所选</button><button id="export">导出 JSON</button></footer>
+<p>请排除推荐内容。列表暂存至浏览器退出，导出文件可能含私有分享参数，请勿公开。复制后到拾知 → 导入收藏 → 粘贴内容。只给旧收藏补图时请选择「补封面」。</p><p>1.6 · 如需拾知自动读取公开原帖，请在扩展详情开启「允许访问文件网址」，然后刷新原来的拾知页面。不会读取登录信息。</p><label><input type="checkbox" id="readTabs" disabled>允许逐条打开原帖读取可见正文</label><p>仅在 AI 整理时按需打开静音标签页。会使用浏览器当前登录状态，可能产生浏览记录。遇到登录或验证暂停该站，点击接管的页面会保留。</p><p id="helpTabs"></p><script src="reader-option.js"></script><script src="popup.js"></script></html>
+
+
